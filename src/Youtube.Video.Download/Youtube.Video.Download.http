@@ -1,0 +1,6 @@
+@Youtube.Video.Download_HostAddress = http://localhost:5046
+
+GET {{Youtube.Video.Download_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
