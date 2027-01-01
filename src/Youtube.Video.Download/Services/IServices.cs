@@ -1,4 +1,4 @@
-interface IServices
+public interface IServices
 {
     bool isRunning { get; }
     Task<bool> IsVideoAvailable(string videoId);
